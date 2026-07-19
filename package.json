@@ -1,0 +1,19 @@
+{
+  "name": "deepfake-vit-detector",
+  "version": "1.0.0",
+  "description": "Deepfake detection website utilizing hybrid vision transformers.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3000",
+    "start": "npx -y http-server . -p 3000"
+  },
+  "keywords": [
+    "deepfake",
+    "vision-transformer",
+    "vit",
+    "detection",
+    "artificial-intelligence"
+  ],
+  "author": "naidukarugonda@gmail.com",
+  "license": "MIT"
+}
